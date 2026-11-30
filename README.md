@@ -25,7 +25,7 @@
 
 ---
 
-## ⚡ The 30-Second Brief (For Engineers & Founders with ADHD)
+## ⚡ The 30-Second Brief
 
 If you're reading this between terminal builds, here is the unvarnished ground truth. When high-level AI runtimes stall motor loops or drop real-time deadlines, **I build deterministic systems with mathematically verified latency bounds**:
 
